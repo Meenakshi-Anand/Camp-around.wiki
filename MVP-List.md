@@ -6,8 +6,8 @@
 ### 2. **Hosting on Heroku - (09/13/2018 1day)**
 
 ### 3. **Listings - (09/15/2018 2days)**
-  * Users can search for all listings 
-  * Users can search for specific listing and listing information
+  * Users can view main page that contains all the listings
+  * Users can view specific listing and listing information
 
 ### 4. **Reviews - (09/17/2018 2days)** 
   * Users can read a list of reviews for a specific listing
