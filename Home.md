@@ -6,6 +6,6 @@ The application allows users to discover and book unique camping experiences to 
 * [Component Hierarchy with Wireframes](#)
 * [Sample State](https://github.com/Meenakshi-Anand/Camp-around/wiki/Sample-State)
 * [Routes](https://github.com/Meenakshi-Anand/Camp-around/wiki/Routes)
-* [Schema](#)
+* [Schema](https://github.com/Meenakshi-Anand/Camp-around/wiki/Schema)
 
 
