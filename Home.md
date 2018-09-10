@@ -5,7 +5,7 @@ The application allows users to discover and book unique camping experiences to 
 * [MVP List](https://github.com/Meenakshi-Anand/Camp-around/wiki/MVP-List)
 * [Component Hierarchy with Wireframes](#)
 * [Sample State](#)
-* [Routes](#)
+* [Routes](https://github.com/Meenakshi-Anand/Camp-around/wiki/Routes)
 * [Schema](#)
 
 
