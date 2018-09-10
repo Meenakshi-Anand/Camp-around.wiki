@@ -1,10 +1,7 @@
 ### 1.**New account creation, login, and guest/demo login - (09/11/2018 2days)**
-  * Users can sign up, sign in, log out.
-  * Users can use a demo login to try the site.
-  * Users can't use certain features without logging in .
-  * Adequate styling
-  * Smooth, bug-free navigation
-  * Seeded with info to demonstrate this feature
+  * Users can sign up, login, and logout
+  * Users can utilize demo login feature
+  * Users are restricted from accessing certain features unless logged in 
 
 ### 2. **Hosting on Heroku - (09/13/2018 1day)**
 
