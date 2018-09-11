@@ -34,7 +34,7 @@
         zipcode: 94705,
         imageUrl: './images/blue.png',
       }
-    }
+    },
     listings: {
      1: {
       _id:<ObjectId1>
@@ -69,6 +69,14 @@
       }
      }
     }
+   },
+   errors: {
+    login: ["Incorrect username or password"],
+    createReview: ["Comment cannot be blank"],
+    createBooking: ["Please select proper check-in and check-out dates"]
+   },
+   isAuthenticated: {
+    isAuthenticated: true
    }
  }
  ```
