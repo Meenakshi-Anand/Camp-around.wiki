@@ -30,7 +30,7 @@ React Component Hierarchy with Wireframes
    * `ListingsIndexItem`
    * `SearchFormContainer`
        * SearchForm
- * State: `listings[id]`
+ * State: `listings`
  * Route: `/`
 
 ![home page](https://github.com/Meenakshi-Anand/Camp-around/blob/master/wireframes/Homepage.png)
