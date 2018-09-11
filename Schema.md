@@ -79,15 +79,12 @@
     required: true
   },
   photos: {
-   image_url: {
-     type:[String],
-     required: true
+    type:[String],
+    required: true
   },
   activities: {
-     activity:{
-       type:[String],
-       required: true
-     }
+     type:[String],
+     required: true
   },
   reviews: {
      user_id: {
