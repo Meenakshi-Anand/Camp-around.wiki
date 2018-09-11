@@ -40,8 +40,7 @@
       _id:<ObjectId1>
       host_id:<ObjectId2>
       title: 'WindTree Vista',
-      description:'WindTree is an awesome retreat perched high on top of the Santa Cruz Mountains in California, 
-      over looking the entire Monterey Bay and Santa Clara Valley.',
+      description:'WindTree is an awesome retreat perched high on top of the Santa Cruz Mountains in California',
       check_in:'After 2PM', 
       check_out:'Before 11AM',
       cancellation_policy:'Moderate',
